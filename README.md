@@ -136,7 +136,7 @@ Through this project, I gained practical experience in:
 
 **Prajakta Mahadev Bagewadi**
 
-Computer Science Engineering Student | Data Science Learner
+Computer Science Engineering Student 
 
 🔗 GitHub: [prajuCodeCraft](https://github.com/prajuCodeCraft)
 
